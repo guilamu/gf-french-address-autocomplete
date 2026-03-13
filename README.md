@@ -98,8 +98,6 @@ The only data sent to a third-party server is the address string typed by the us
 ### 1.0.0 — 2026-03-13
 - **New:** Initial release
 - **New:** BAN API autocomplete on Gravity Forms Address fields
-- **New:** Per-plugin settings: result limit, debounce delay, minimum characters, geolocation bias
-- **New:** Per-form settings: enable/disable autocomplete, restrict address type
 - **New:** Lat/lng and full place object saved as entry meta on submission
 - **New:** ARIA-compliant dropdown with keyboard navigation
 - **New:** GitHub auto-update support
