@@ -1,0 +1,137 @@
+# French translation for GF French Address Autocomplete
+# Copyright (C) 2026 guilamu
+# This file is distributed under the AGPL-3.0-or-later license.
+# Translators: guilamu
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: GF French Address Autocomplete 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/guilamu/gf-french-address-autocomplete/issues\n"
+"POT-Creation-Date: 2026-03-13 09:00+0100\n"
+"PO-Revision-Date: 2026-03-13 10:19+0100\n"
+"Last-Translator: guilamu\n"
+"Language-Team: French\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"X-Generator: Poedit 3.8\n"
+"X-Domain: gf-french-address-autocomplete\n"
+
+#. Plugin Name of the plugin
+msgid "GF French Address Autocomplete"
+msgstr "GF French Address Autocomplete"
+
+#. Description of the plugin
+msgid "Adds French address autocomplete to Gravity Forms Address fields using the free Base Adresse Nationale API (no API key required)."
+msgstr "Ajoute l'autocomplétion d'adresses françaises aux champs Adresse de Gravity Forms via l'API Base Adresse Nationale gratuite (sans clé API)."
+
+#: includes/class-gf-french-address-autocomplete.php
+msgid "General Settings"
+msgstr "Réglages généraux"
+
+#: includes/class-gf-french-address-autocomplete.php
+msgid "Configure the behaviour of the French address autocomplete."
+msgstr "Configurez le comportement de l'autocomplétion d'adresses françaises."
+
+#: includes/class-gf-french-address-autocomplete.php
+msgid "Number of suggestions"
+msgstr "Nombre de suggestions"
+
+#: includes/class-gf-french-address-autocomplete.php
+msgid "Maximum number of address suggestions shown in the dropdown (1–20)."
+msgstr "Nombre maximum de suggestions d'adresses affichées dans la liste déroulante (1–20)."
+
+#: includes/class-gf-french-address-autocomplete.php
+msgid "Minimum characters to trigger"
+msgstr "Nombre minimal de caractères pour déclencher"
+
+#: includes/class-gf-french-address-autocomplete.php
+msgid "Autocomplete is triggered after this many characters are typed (1–10)."
+msgstr "L'autocomplétion se déclenche après avoir saisi ce nombre de caractères (1–10)."
+
+#: includes/class-gf-french-address-autocomplete.php
+msgid "Debounce delay (ms)"
+msgstr "Délai anti-rebond (ms)"
+
+#: includes/class-gf-french-address-autocomplete.php
+msgid "Delay in milliseconds between keystrokes and the API request (100–2000)."
+msgstr "Délai en millisecondes entre les frappes au clavier et la requête API (100–2000)."
+
+#: includes/class-gf-french-address-autocomplete.php
+msgid "Geolocation bias"
+msgstr "Biais par géolocalisation"
+
+#: includes/class-gf-french-address-autocomplete.php
+msgid "When enabled, the browser will request the user's location once to bias autocomplete results toward their area."
+msgstr "Lorsque cette option est activée, le navigateur demandera une fois la localisation de l'utilisateur afin de favoriser les résultats proches de sa position."
+
+#: includes/class-gf-french-address-autocomplete.php
+msgid "Bias results by user location (Browser Geolocation API)"
+msgstr "Favoriser les résultats selon la position de l'utilisateur (API Géolocalisation du navigateur)"
+
+#: includes/class-gf-french-address-autocomplete.php
+msgid "Save Settings"
+msgstr "Enregistrer les réglages"
+
+#: includes/class-gf-french-address-autocomplete.php
+msgid "French Address Autocomplete"
+msgstr "Autocomplétion Adresse France"
+
+#: includes/class-gf-french-address-autocomplete.php
+msgid "Autocomplete"
+msgstr "Autocomplétion"
+
+#: includes/class-gf-french-address-autocomplete.php
+msgid "Enable French address autocomplete on the Address fields of this form."
+msgstr "Active l'autocomplétion d'adresses françaises sur les champs Adresse de ce formulaire."
+
+#: includes/class-gf-french-address-autocomplete.php
+msgid "Enable autocomplete on this form"
+msgstr "Activer l'autocomplétion sur ce formulaire"
+
+#: includes/class-gf-french-address-autocomplete.php
+msgid "Restrict to address type"
+msgstr "Restreindre au type d'adresse"
+
+#: includes/class-gf-french-address-autocomplete.php
+msgid "Filter the BAN API results to a specific address type. Leave blank to return all types."
+msgstr "Filtre les résultats de l'API BAN selon un type d'adresse. Laissez vide pour obtenir tous les types."
+
+#: includes/class-gf-french-address-autocomplete.php
+msgid "All types"
+msgstr "Tous les types"
+
+#: includes/class-gf-french-address-autocomplete.php
+msgid "House numbers only"
+msgstr "Numéros de rue uniquement"
+
+#: includes/class-gf-french-address-autocomplete.php
+msgid "Streets only"
+msgstr "Rues uniquement"
+
+#: includes/class-gf-french-address-autocomplete.php
+msgid "Municipalities only"
+msgstr "Communes uniquement"
+
+#: assets/js/gffaa-autocomplete.js
+msgid "No results found"
+msgstr "Aucun résultat trouvé"
+
+#: assets/js/gffaa-autocomplete.js
+msgid "Searching…"
+msgstr "Recherche en cours…"
+
+#: assets/js/gffaa-autocomplete.js
+msgid "Error fetching suggestions"
+msgstr "Erreur lors du chargement des suggestions"
+
+#. translators: %d is the number of suggestions
+#: assets/js/gffaa-autocomplete.js
+msgid "%d suggestions"
+msgstr "%d suggestions"
+
+#: includes/class-github-updater.php
+msgid "Unable to rename the update folder. Please retry or update manually."
+msgstr "Impossible de renommer le dossier de mise à jour. Veuillez réessayer ou effectuer la mise à jour manuellement."
