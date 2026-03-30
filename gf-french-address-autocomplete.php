@@ -4,7 +4,7 @@
  * Plugin URI:  https://github.com/guilamu/gf-french-address-autocomplete
  * Description: Adds French address autocomplete to Gravity Forms Address fields
  *              using the free Base Adresse Nationale API (no API key required).
- * Version:     1.0.0
+ * Version:     1.0.1
  * Author:      guilamu
  * Author URI:  https://github.com/guilamu
  * Text Domain: gf-french-address-autocomplete
@@ -20,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 // Plugin constants.
-define( 'GFFAA_VERSION',         '1.0.0' );
+define( 'GFFAA_VERSION',         '1.0.1' );
 define( 'GFFAA_PATH',            plugin_dir_path( __FILE__ ) );
 define( 'GFFAA_URL',             plugin_dir_url( __FILE__ ) );
 define( 'GFFAA_MIN_GF_VERSION',  '2.7' );
@@ -66,3 +66,29 @@ class GF_French_Address_Autocomplete_Bootstrap {
 function gf_french_address_autocomplete(): GF_French_Address_Autocomplete {
     return GF_French_Address_Autocomplete::get_instance();
 }
+
+/**
+ * Add a "View details" thickbox link to the plugin row meta.
+ *
+ * @param array  $links Plugin row meta links.
+ * @param string $file  Plugin file path.
+ * @return array Modified links.
+ */
+add_filter( 'plugin_row_meta', function ( array $links, string $file ): array {
+    if ( 'gf-french-address-autocomplete/gf-french-address-autocomplete.php' !== $file ) {
+        return $links;
+    }
+
+    $links[] = sprintf(
+        '<a href="%s" class="thickbox open-plugin-details-modal" aria-label="%s" data-title="%s">%s</a>',
+        esc_url( self_admin_url(
+            'plugin-install.php?tab=plugin-information&plugin=gf-french-address-autocomplete'
+            . '&TB_iframe=true&width=772&height=926'
+        ) ),
+        esc_attr__( 'More information about GF French Address Autocomplete', 'gf-french-address-autocomplete' ),
+        esc_attr__( 'GF French Address Autocomplete', 'gf-french-address-autocomplete' ),
+        esc_html__( 'View details', 'gf-french-address-autocomplete' )
+    );
+
+    return $links;
+}, 10, 2 );

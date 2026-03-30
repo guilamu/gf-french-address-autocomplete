@@ -95,6 +95,12 @@ The only data sent to a third-party server is the address string typed by the us
 
 ## Changelog
 
+### 1.0.1 — 2026-03-30
+- **Improved:** Rewritten GitHub updater with README.md parsing for the "View details" modal
+- **New:** "View details" thickbox link in the plugin row meta
+- **New:** Parsedown.php dependency for Markdown-to-HTML conversion
+- **New:** Gravity Forms version requirement shown in plugin details sidebar
+
 ### 1.0.0 — 2026-03-13
 - **New:** Initial release
 - **New:** BAN API autocomplete on Gravity Forms Address fields

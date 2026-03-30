@@ -5,10 +5,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: GF French Address Autocomplete 1.0.0\n"
+"Project-Id-Version: GF French Address Autocomplete 1.0.1\n"
 "Report-Msgid-Bugs-To: https://github.com/guilamu/gf-french-address-autocomplete/issues\n"
 "POT-Creation-Date: 2026-03-13 09:00+0100\n"
-"PO-Revision-Date: 2026-03-13 10:19+0100\n"
+"PO-Revision-Date: 2026-03-30 13:59+0200\n"
 "Last-Translator: guilamu\n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
@@ -135,3 +135,11 @@ msgstr "%d suggestions"
 #: includes/class-github-updater.php
 msgid "Unable to rename the update folder. Please retry or update manually."
 msgstr "Impossible de renommer le dossier de mise à jour. Veuillez réessayer ou effectuer la mise à jour manuellement."
+
+#: gf-french-address-autocomplete.php
+msgid "More information about GF French Address Autocomplete"
+msgstr "Plus d'informations sur GF French Address Autocomplete"
+
+#: gf-french-address-autocomplete.php
+msgid "View details"
+msgstr "Voir les détails"
